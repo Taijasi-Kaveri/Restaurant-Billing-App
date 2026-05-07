@@ -1,0 +1,57 @@
+.HomePage{
+  width:1350px;
+  max-width:1350px;
+  margin:0 auto;
+  padding:0 12px 24px;
+}
+
+.TopTabs{
+  display:flex;
+  gap:12px;
+  margin-top:14px;
+  margin-bottom:14px;
+}
+
+.TopTab{
+  flex:1;
+  height:52px;
+  border-radius:12px;
+  border:1px solid #cfe3ea;
+  background:#fff;
+  color:#0b2a3a;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  font-weight:700;
+  cursor:pointer;
+  transition:transform .08s ease, box-shadow .15s ease, background-color .15s ease;
+  box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.TopTab:hover{
+  transform:translateY(-1px);
+  box-shadow:0 6px 16px rgba(0,0,0,.10);
+}
+
+.TopTab.active{
+  background:#e74c3c;
+  border-color:#e74c3c;
+  color:#fff;
+  box-shadow:0 8px 20px rgba(231,76,60,.25);
+}
+
+.TopTabIcon{
+  font-size:18px;
+  line-height:1;
+}
+
+.TopTabLabel{
+  font-size:16px;
+}
+
+.HomeContent{
+  background:#ffffff;
+  border-radius:14px;
+}
+
