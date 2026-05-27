@@ -44,7 +44,12 @@
 .TopTabIcon{
   font-size:18px;
   line-height:1;
+  display:inline-flex;
+  width:20px;
+  align-items:center;
+  justify-content:center;
 }
+
 
 .TopTabLabel{
   font-size:16px;

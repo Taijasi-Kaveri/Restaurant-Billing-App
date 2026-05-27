@@ -26,9 +26,16 @@
 }
 
 
+
 .App-link {
   color: #61dafb;
 }
+
+/* Small helper for consistent header icon sizing */
+.App-header h1 span[aria-hidden="true"] {
+  display: inline-flex;
+}
+
 
 @keyframes App-logo-spin {
   from {
