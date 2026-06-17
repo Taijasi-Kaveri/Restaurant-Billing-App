@@ -1,0 +1,193 @@
+:root{
+  --navy:#0f2d3b;
+  --teal:#1a5276;
+  --accent:#e74c3c;
+}
+
+.MenuPage{
+  padding: 18px 0;
+}
+
+.MenuCard{
+  background:#fff;
+  border-radius:14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+  padding: 18px;
+}
+
+.MenuHeading{
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.InfoBar{
+  margin-top: 12px;
+  background: #e9f7ff;
+  border: 1px solid #bfe7ff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.InfoBarLeft{
+  display:flex;
+  flex-direction:column;
+  gap: 6px;
+}
+
+.InfoRow{
+  font-size: 14px;
+  color:#0f3550;
+  font-weight: 700;
+}
+
+.InfoRow span{
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.InfoSub{
+  color:#7a8a96;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ExcelBtn{
+  background: #0b6aa6;
+  color:#fff;
+  border:none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 800;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(11,106,166,.25);
+}
+
+.ExcelBtn:hover{
+  filter: brightness(0.98);
+}
+
+.MenuTableWrap{
+  margin-top: 16px;
+}
+
+.MenuTable{
+  width:100%;
+  border-collapse: collapse;
+  overflow:hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+.MenuTable thead th{
+  background: var(--navy);
+  color:#fff;
+  padding: 12px 10px;
+  font-size: 14px;
+  text-align:left;
+  font-weight: 900;
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+
+.MenuTable thead th:last-child{border-right:none;}
+
+.MenuTable tbody td{
+  padding: 12px 10px;
+  font-size: 14px;
+  color: #12212a;
+  border-top: 1px solid #edf2f6;
+}
+
+.MenuTable tbody tr:nth-child(even){
+  background: #fbfdff;
+}
+
+.MenuItemNameCell{
+  font-weight: 900;
+  color: #0f2d3b;
+}
+
+.MenuForm{
+  margin-top: 16px;
+  display:flex;
+  align-items:flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.FormFields{
+  display:flex;
+  gap: 14px;
+  flex: 1;
+}
+
+.Field{
+  flex: 1;
+  min-width: 210px;
+}
+
+.Label{
+  font-size: 14px;
+  color:#0b6aa6;
+  font-weight: 900;
+  display:flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.Mandatory{
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.Input{
+  margin-top: 8px;
+  width: 100%;
+  border: 1px solid #d7e6ee;
+  border-radius: 10px;
+  padding: 12px 12px;
+  outline:none;
+  font-size: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.04);
+}
+
+.Input:focus{
+  border-color: #7fc5e7;
+}
+
+.FormNote{
+  margin-top: 8px;
+  font-size: 12px;
+  color:#7a8a96;
+  font-weight: 700;
+}
+
+.AddBtn{
+  background: #17a398;
+  border:none;
+  color:#fff;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 900;
+  cursor:pointer;
+  height: fit-content;
+  box-shadow: 0 10px 24px rgba(23,163,152,.25);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width: 160px;
+}
+
+.AddBtn:hover{filter: brightness(0.98);}
+
